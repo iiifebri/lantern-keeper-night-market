@@ -1,0 +1,27 @@
+// Scene 4 data: Charm and Kite Pier palette, kinds, heroes, differences.
+export const CHARM_KITE_PIER = {
+  name: 'Charm and Kite Pier',
+  awning: ['#274690', '#f2e3c6'],
+  lanternCycle: ['#4d7dd8', '#f2b544', '#e5484d', '#57d9a3'],
+  flagColors: ['#274690', '#f2b544'],
+  flagPattern: 'stripe',
+  shelfA: { kinds: ['kite'], colors: ['#e5484d', '#f2b544', '#57d9a3', '#e97fb0'] },
+  shelfB: { kinds: ['charmStand'], colors: ['#f2b544', '#57d9a3', '#e97fb0', '#4d7dd8'] },
+  counter: { kinds: ['barrel'], colors: ['#8a5a34'] },
+  charmGlyphs: ['flower', 'fish', 'flower', 'fish', 'flower', 'fish'],
+  accent: '#1d3468',
+  sign: 'WALA',
+  heroLeft: 'bigKite',
+  heroRight: 'fishString',
+  extras: { pier: true },
+  differences: [
+    { id: 's4d1', key: 'shelfA4.color', left: '#e5484d', right: '#57d9a3', cx: 328, cy: 256, r: 40 },
+    { id: 's4d2', key: 'lantern1.pattern', left: 'plain', right: 'stripe', cx: 132, cy: 62, r: 40 },
+    { id: 's4d3', key: 'shelfB5.glyph', left: 'fish', right: 'star', cx: 396, cy: 343, r: 34 },
+    { id: 's4d4', key: 'counter0.count', left: 2, right: 3, cx: 72, cy: 430, r: 46 },
+    { id: 's4d5', key: 'charm3.dy', left: 0, right: 18, cx: 352, cy: 254, r: 34 },
+    { id: 's4d6', key: 'flag0.present', left: true, right: false, cx: 38, cy: 167, r: 34 },
+    { id: 's4d7', key: 'heroRight.count', left: 5, right: 4, cx: 500, cy: 386, r: 46 },
+    { id: 's4d8', key: 'refl3.color', left: '#57d9a3', right: '#4d7dd8', cx: 302, cy: 508, r: 40 },
+  ],
+};

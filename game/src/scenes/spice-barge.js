@@ -1,0 +1,27 @@
+// Scene 2 data: Spice Barge palette, motif kinds, heroes, differences.
+export const SPICE_BARGE = {
+  name: 'Spice Barge',
+  awning: ['#7a3b8f', '#f2e3c6'],
+  lanternCycle: ['#f2b544', '#e97fb0', '#9b5de5', '#f2762e'],
+  flagColors: ['#9b5de5', '#f2b544'],
+  flagPattern: 'dot',
+  shelfA: { kinds: ['spiceJar'], colors: ['#d64533', '#e8a13a', '#7fb069', '#8f4b2f'] },
+  shelfB: { kinds: ['bottle'], colors: ['#2e8b8b', '#b3392e', '#e8a13a', '#4d7dd8'] },
+  counter: { kinds: ['basket'], colors: ['#d64533', '#e8a13a', '#7fb069', '#8f4b2f'] },
+  charmGlyphs: ['fish', 'flower', 'fish', 'flower', 'fish', 'flower'],
+  accent: '#4a2a5e',
+  sign: 'SAFA',
+  heroLeft: 'scale',
+  heroRight: 'sacks',
+  extras: {},
+  differences: [
+    { id: 's2d1', key: 'shelfA2.color', left: '#7fb069', right: '#d64533', cx: 192, cy: 256, r: 40 },
+    { id: 's2d2', key: 'lantern5.color', left: '#e97fb0', right: '#9b5de5', cx: 472, cy: 62, r: 40 },
+    { id: 's2d3', key: 'counter1.count', left: 1, right: 2, cx: 176, cy: 430, r: 46 },
+    { id: 's2d4', key: 'charm4.glyph', left: 'fish', right: 'flower', cx: 432, cy: 236, r: 34 },
+    { id: 's2d5', key: 'shelfB6.present', left: true, right: false, cx: 464, cy: 343, r: 34 },
+    { id: 's2d6', key: 'flag3.pattern', left: 'dot', right: 'plain', cx: 236, cy: 167, r: 34 },
+    { id: 's2d7', key: 'heroLeft.panDy', left: 0, right: 16, cx: 144, cy: 408, r: 46 },
+    { id: 's2d8', key: 'refl1.present', left: true, right: false, cx: 132, cy: 508, r: 40 },
+  ],
+};

@@ -1,0 +1,27 @@
+// Scene 5 data: Mask and Drum Barge palette, kinds, heroes, differences.
+export const MASK_DRUM_BARGE = {
+  name: 'Mask and Drum Barge',
+  awning: ['#8f2d3f', '#f2e3c6'],
+  lanternCycle: ['#e5484d', '#f2762e', '#f2b544', '#e97fb0'],
+  flagColors: ['#8f2d3f', '#f2b544'],
+  flagPattern: 'dot',
+  shelfA: { kinds: ['mask'], colors: ['#f5ead0', '#e8a13a', '#b3392e', '#2e8b8b'] },
+  shelfB: { kinds: ['drum'], colors: ['#8f4b2f', '#b3392e', '#274690', '#2e8b8b'] },
+  counter: { kinds: ['drum', 'maskStand', 'drum', 'maskStand', 'maskStand'], colors: ['#b3392e', '#f5ead0', '#274690', '#e8a13a', '#f5ead0'] },
+  charmGlyphs: ['star', 'fish', 'star', 'fish', 'star', 'fish'],
+  accent: '#5e1f2c',
+  sign: 'DUMA',
+  heroLeft: 'festivalDrum',
+  heroRight: 'maskPole',
+  extras: {},
+  differences: [
+    { id: 's5d1', key: 'shelfA1.variant', left: 'feather', right: 'horn', cx: 124, cy: 256, r: 40 },
+    { id: 's5d2', key: 'lantern4.color', left: '#e5484d', right: '#f2762e', cx: 392, cy: 84, r: 40 },
+    { id: 's5d3', key: 'shelfB2.pattern', left: 'zigzag', right: 'straight', cx: 192, cy: 343, r: 34 },
+    { id: 's5d4', key: 'charm5.glyph', left: 'fish', right: 'moon', cx: 512, cy: 236, r: 34 },
+    { id: 's5d5', key: 'counter4.scale', left: 1, right: 0.8, cx: 488, cy: 430, r: 46 },
+    { id: 's5d6', key: 'flag4.pattern', left: 'dot', right: 'stripe', cx: 302, cy: 167, r: 34 },
+    { id: 's5d7', key: 'heroLeft.count', left: 2, right: 1, cx: 104, cy: 420, r: 46 },
+    { id: 's5d8', key: 'moon.scale', left: 1, right: 0.77, cx: 548, cy: 52, r: 40 },
+  ],
+};

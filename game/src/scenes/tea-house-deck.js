@@ -1,0 +1,28 @@
+// Scene 3 data: Tea House Deck, the cover scene. Palette, kinds, heroes,
+// differences. Cover staging finds s3d1, s3d2 and s3d4, leaving four.
+export const TEA_HOUSE_DECK = {
+  name: 'Tea House Deck',
+  awning: ['#2e8b8b', '#f2e3c6'],
+  lanternCycle: ['#57d9a3', '#f2b544', '#e97fb0', '#f5ead0'],
+  flagColors: ['#2e8b8b', '#f2e3c6'],
+  flagPattern: 'zigzag',
+  shelfA: { kinds: ['teapot'], colors: ['#b3392e', '#2e8b8b', '#f2b544', '#7a3b8f'] },
+  shelfB: { kinds: ['cupStack'], colors: ['#b3392e', '#2e8b8b', '#f2b544', '#7a3b8f'] },
+  counter: { kinds: ['plant', 'books', 'plant', 'books', 'plant'], colors: ['#b3392e', '#2e8b8b', '#f2b544'] },
+  charmGlyphs: ['moon', 'star', 'moon', 'star', 'moon', 'star'],
+  accent: '#1f5f5f',
+  sign: 'TEHA',
+  heroLeft: 'teaTable',
+  heroRight: 'catSit',
+  extras: { umbrella: true },
+  differences: [
+    { id: 's3d1', key: 'lantern3.color', left: '#f5ead0', right: '#f2b544', cx: 302, cy: 56, r: 40 },
+    { id: 's3d2', key: 'shelfA6.color', left: '#2e8b8b', right: '#8f2d3f', cx: 464, cy: 256, r: 40 },
+    { id: 's3d3', key: 'shelfB3.count', left: 3, right: 2, cx: 260, cy: 343, r: 34 },
+    { id: 's3d4', key: 'charm0.present', left: true, right: false, cx: 92, cy: 236, r: 34 },
+    { id: 's3d5', key: 'counter2.pattern', left: 'plain', right: 'zigzag', cx: 280, cy: 430, r: 46 },
+    { id: 's3d6', key: 'flag5.color', left: '#2e8b8b', right: '#f2b544', cx: 368, cy: 167, r: 34 },
+    { id: 's3d7', key: 'heroRight.dx', left: 0, right: -24, cx: 488, cy: 420, r: 46 },
+    { id: 's3d8', key: 'refl6.scale', left: 1, right: 0.53, cx: 552, cy: 508, r: 40 },
+  ],
+};
